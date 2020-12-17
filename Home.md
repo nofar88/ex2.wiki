@@ -67,6 +67,6 @@ In the `GraphPanel` class we have put all the functions related to graphics such
 In the `GraphFrame` class we created the view window and added the panel to it.
   In the graphical part of the task we were asked that the graphical window be resizeable and we did this by having each time a move occurs then the graphical window "repaints itself", And we also used the `Range2Range` class that we received along with the task.
 
-![enter image description here](https://github.com/nofar88/ex2pokemon/blob/master/photo/%D7%98%D7%91%D7%9C%D7%94%20%D7%9C%D7%9E%D7%A9%D7%97%D7%A7%201.PNG?raw=true)
+![enter image description here](https://github.com/nofar88/ex2/blob/master/src/gameClient/%D7%98%D7%91%D7%9C%D7%94%20%D7%9C%D7%9E%D7%A9%D7%97%D7%A7%201.PNG?raw=true)
 
-![enter image description here](https://github.com/nofar88/ex2pokemon/blob/master/photo/%D7%9E%D7%A9%D7%97%D7%A7%20%D7%94%D7%A4%D7%95%D7%A7%D7%9E%D7%95%D7%A0%D7%99%D7%9D.PNG?raw=true)
+![enter image description here](https://github.com/nofar88/ex2/blob/master/src/gameClient/%D7%9E%D7%A9%D7%97%D7%A7%20%D7%94%D7%A4%D7%95%D7%A7%D7%9E%D7%95%D7%A0%D7%99%D7%9D.PNG?raw=true)
