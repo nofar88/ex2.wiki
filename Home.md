@@ -86,9 +86,11 @@ In the `GraphFrame` class we created the view window and added the panel to it.
   In the graphical part of the task we were asked that the graphical window be resizeable and we did this by having each time a move occurs then the graphical window "repaints itself", And we also used the `Range2Range` class that we received along with the task.
 
 ### In order to run the game through the jar, you need to enter the ID and the scenario number you want to play in the submission box.
-
-|https://github.com/nofar88/ex2/blob/master/doc/%D7%9B%D7%A0%D7%99%D7%A1%D7%94.PNG?raw=true|https://github.com/nofar88/ex2/blob/master/doc/%D7%9B%D7%A0%D7%99%D7%A1%D7%94%202.PNG?raw=true        |
+<img width="200" height="150" src="https://github.com/nofar88/ex2/blob/master/doc/%D7%9B%D7%A0%D7%99%D7%A1%D7%94.PNG?">|<img width="200" height="150" src="https://github.com/nofar88/ex2/blob/master/doc/%D7%9B%D7%A0%D7%99%D7%A1%D7%94%202.PNG?"> |
 |---|---|
+
+
+
 
 
 
